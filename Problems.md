@@ -1,5 +1,3 @@
-# Problems
-
 ## pip is unavailable for Python2 on Catalina (10.15)
 
 ### Problem
