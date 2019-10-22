@@ -1,5 +1,3 @@
-# Keybindings
-
 ## Concepts
 
 ## Remapping ESC key
