@@ -1,5 +1,3 @@
-# Installation
-
 ## Install Xcode CLI tools
 
 `xcode-select --install`
