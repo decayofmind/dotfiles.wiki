@@ -1,16 +1,13 @@
-## Install Xcode CLI tools
+## Homebrew
 
-`xcode-select --install`
+https://brew.sh
+
+`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
 ## yadm
 
-```sh
-  sudo mkdir -p -m 775 /usr/local/bin && \
-  sudo chown $USER:staff /usr/local/bin && \
-  curl -fLo /usr/local/bin/yadm https://github.com/TheLocehiliosan/yadm/raw/master/yadm && \
-  chmod a+x /usr/local/bin/yadm
-```
+https://yadm.io/
 
-```sh
-  yadm clone https://github.com/decayofmind/dotfiles.git
-```
+`brew install yadm`
+
+`yadm clone https://github.com/decayofmind/dotfiles.git`
