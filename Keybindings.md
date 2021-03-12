@@ -1,6 +1,10 @@
-## Concepts
+## Karabiner-Elements
 
-## Remapping ESC key
+All advanced keybindings are set up using [Karabiner-Elements](https://karabiner-elements.pqrs.org)
+
+
+
+## Remapping ESC key (Native)
 
 Go to:
 
@@ -9,5 +13,3 @@ Go to:
 ...and remap CapsLock to ESC
 
 ## Moom and Keymou
-
-## HJKL navigation
