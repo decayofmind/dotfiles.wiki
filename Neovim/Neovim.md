@@ -1,5 +1,7 @@
 ## Inspiration
 
+- https://github.com/Allaman/nvim
+- https://github.com/folke/dot
 - https://github.com/nvim-lua/kickstart.nvim
 - https://github.com/alpha2phi/neovim-for-beginner - [blog](https://alpha2phi.medium.com/learn-neovim-the-practical-way-8818fcf4830f#545a)
 
@@ -12,37 +14,6 @@
 - [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim)
 
 ## Plugins
-
-### Improve start-up time
-
-- [lewis6991/impatient.nvim](https://github.com/lewis6991/impatient.nvim)
-
-#### Problems with hererocks-lua and mpack
-
-##### hererocks-lua
-
-If every time after `:PackerSync` you see that `hererocks-lua` is being compiled, then there's a problem installing it.
-
-```bash
-~/.cache/nvim/packer_hererocks
-export MACOSX_DEPLOYMENT_TARGET=10.15 && python ./hererocks.py -j 2.1.0-beta3 -r latest --verbose ./2.1.0-beta3
-```
-
-##### mpack
-
-Current version of libmpack-lua can't be installed due to problems with headers (see https://github.com/libmpack/libmpack-lua/issues/27).
-
-There's a PR fixing this yet not merged (https://github.com/libmpack/libmpack-lua/pull/28).
-
-```bash
-cd ~/.cache/nvin/packer_hererocks && . ./bin/activate
-git clone https://github.com/libmpack/libmpack-lua.git && cd libmpack-lua
-git checkout origin/fix-macos-compilation-snprintf
-make # will fail
-pushd .deps/5.1.5/src/lua/src/ && make macosx && popd
-luarocks make mpack-1.0.9-0.rockspec # should compile
-cd ../ && rm -rf libmpack-lua
-```
 
 ### [blackCauldron7/surround.nvim](https://github.com/blackCauldron7/surround.nvim)
 
