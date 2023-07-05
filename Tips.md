@@ -1,3 +1,9 @@
+## Chrome
+
+### Scrollable tab bar
+
+![chrome_settings](Tips/_assets/chrome_settings.png)
+
 ## Pipenv
 
 Add to project's `.envrc`:
