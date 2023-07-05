@@ -7,7 +7,7 @@
   * Maps arrows to HJKL
   * CapsLock to ESC
   * Prevents accidental Cmd-Q
-* [Keymoy](https://manytricks.com/keymou/) - Replaces mouse with keyboard. Clicks, moves by division and swap between displays.
+* [Keymou](https://manytricks.com/keymou/) - Replaces mouse with keyboard. Clicks, moves by division and swap between displays.
 * [Moom](https://manytricks.com/moom/) - Move, resize and position windows. All with keystrokes.
 * [rcmd](https://lowtechguys.com/rcmd/) - App switcher using right CMD button and letters.
   As I typically have a small set of apps opened, it helps me to switch between them faster than Cmd-Tab.
